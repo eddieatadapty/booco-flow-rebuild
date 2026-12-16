@@ -1,0 +1,89 @@
+{
+ "app": "booco",
+ "domain": "alc.co.jp",
+ "page": "https://eddieatadapty.github.io/booco-flow-rebuild/",
+ "status": "local build, not published",
+ "ads_found": false,
+ "flows": [
+  {
+   "channel": "App Store search",
+   "audience": "TOEIC®",
+   "search": "TOEIC 対策",
+   "headline": "What score are you aiming for?",
+   "paywall_opens_on": "the book their score picked (キクタンTOEIC® L&Rテスト SCORE600)",
+   "note": "7 free days as a timeline: today, a reminder on day 5, day 7"
+  },
+  {
+   "channel": "App Store search",
+   "audience": "英検",
+   "search": "英検 対策",
+   "headline": "Which grade are you going for?",
+   "paywall_opens_on": "their grade in the headline (英検2級: all the way to a pass)",
+   "note": "Yearly / Monthly switch with ¥1,917 a month as the big number"
+  },
+  {
+   "channel": "App Store search",
+   "audience": "trips and everyday English",
+   "search": "旅行英会話",
+   "headline": "How much time a week?",
+   "paywall_opens_on": "Free and Plus side by side",
+   "note": "the first win is a free track playing, minutes counting toward their week"
+  }
+ ],
+ "today": {
+  "text": "we couldn’t see the first launch, so every phone starts on the Japanese App Store page"
+ },
+ "prices": {
+  "yearly": "¥23,000",
+  "monthly": "¥3,200",
+  "trial": "7 days, first-time members",
+  "source": "Japanese App Store In-App Purchases list; booco.jp price plan and FAQ"
+ },
+ "asks": [
+  "What score are you aiming for?",
+  "Which grade are you going for?",
+  "How much time a week?"
+ ],
+ "paywall": {
+  "headline": "Aim for 600: 7 days free",
+  "uses_answers": true
+ },
+ "rebuild": "one question per audience opens their book, grade or weekly goal, a first right answer or free track comes before any price, and Yearly is picked at ¥1,917 a month",
+ "ideas": [
+  {
+   "n": 1,
+   "title": "A first right answer before any price",
+   "screen": "First win",
+   "outcome": "+10–20% trial starts"
+  },
+  {
+   "n": 2,
+   "title": "Ask their goal, open its book",
+   "screen": "One question",
+   "outcome": "+8–20% trial starts"
+  },
+  {
+   "n": 3,
+   "title": "Make the yearly plan the easy pick",
+   "screen": "Paywall",
+   "outcome": "+10–15% ARPU"
+  },
+  {
+   "n": 4,
+   "title": "Your stars and what Plus adds, at the price",
+   "screen": "Paywall",
+   "outcome": "+10–15% trial starts"
+  },
+  {
+   "n": 5,
+   "title": "A smaller step for people who close",
+   "screen": "If they close",
+   "outcome": "+3–6% trial starts"
+  }
+ ],
+ "outcome": {
+  "trial_starts": "+10–20%",
+  "arpu": "+10–15%",
+  "note": "They overlap, so they don’t add up."
+ }
+}
