@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>booco Wrapped 2026</title>
+<meta name="description" content="A year-end growth audit for booco from Adapty: what learners say, what your Plus prices show and five ideas for 2027.">
+<meta property="og:title" content="booco, your 2026 is wrapped">
+<meta property="og:description" content="What learners say, what your Plus prices show and five ideas for 2027. A year-end growth audit from Adapty.">
+<meta property="og:url" content="https://eddieatadapty.github.io/booco-flow-rebuild/wrapped.html">
+<meta property="og:image" content="https://eddieatadapty.github.io/booco-flow-rebuild/assets/wrapped/booco-wrapped-og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://eddieatadapty.github.io/booco-flow-rebuild/assets/wrapped/booco-wrapped-og.png">
+<link rel="icon" href="assets/brand/appstore-icon.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Noto+Sans+JP:wght@500;700;800;900&family=Noto+Serif:ital,wght@1,600;1,700&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* booco: #009893 teal, #00ada9, #006966 deep, #f8bc00 yellow and #fd91d0 pig pink, sampled from the app.
+     Festive accents for a Japanese new year: beni red, gold, plum blossom, first sunrise over seigaiha waves. */
+  --teal:#009893; --teal2:#00ada9; --deep:#006966; --ink:#05292A; --night:#073536; --sea:#0A4544;
+  --gold:#F8BC00; --gold2:#FFD54A; --grad:linear-gradient(90deg,#F8BC00,#FFE38A);
+  --beni:#C8323A; --beni2:#9E1F2A; --plum:#FD91D0; --plum2:#EF52AD;
+  --cream:#FFF8EA; --paper:#FBF5E8; --mint:#CBEDEB;
+  --sans:'Inter','Noto Sans JP',-apple-system,system-ui,sans-serif; --serif:'Noto Serif','Noto Serif JP',Georgia,serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{background:var(--ink);color:var(--cream);font-family:var(--sans);overflow:hidden;-webkit-font-smoothing:antialiased}
+html[lang=ja] body{font-feature-settings:"palt"}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+
+/* ───────── gift scene ───────── */
+.scene{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  background:radial-gradient(120% 80% at 50% 0%,#0B4A49 0%,#073536 45%,#05292A 100%);overflow:hidden}
+#spark{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.branch{position:absolute;top:0;left:0;right:0;height:150px;pointer-events:none;z-index:1}
+.branch svg{position:absolute;top:0;overflow:visible}
+.blos{position:absolute;width:var(--s,16px);height:var(--s,16px);transform:translate(-50%,-50%) rotate(var(--r,0deg));background:var(--img) center/contain no-repeat;
+  animation:bloom .7s var(--on,0s) both,breathe var(--t,3s) ease-in-out calc(var(--on,0s) + .7s) infinite alternate}
+@keyframes bloom{from{opacity:0;transform:translate(-50%,-50%) scale(.2) rotate(var(--r,0deg))}}
+@keyframes breathe{to{transform:translate(-50%,-50%) scale(1.12) rotate(calc(var(--r,0deg) + 14deg))}}
+.bar{position:absolute;bottom:14px;left:20px;right:20px;display:flex;justify-content:space-between;align-items:center;gap:14px;z-index:3;font-size:13px;font-weight:700;color:var(--cream)}
+.bar .brand{opacity:.75}
+.bar .sp{flex:1}
+.bar .skip{text-decoration:none;border-bottom:1.5px solid rgba(255,248,234,.4)}
+.lang{display:flex;gap:2px;background:rgba(255,248,234,.12);border-radius:99px;padding:3px}
+.lang a{text-decoration:none;padding:4px 10px;border-radius:99px;opacity:.8}
+.lang a.on{background:var(--cream);color:var(--ink);opacity:1}
+@media (max-width:520px){.bar .brand{display:none}}
+.intro{position:relative;z-index:2;text-align:center;padding:0 20px;margin-top:84px}
+.kick{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.intro h1{font-weight:900;font-size:clamp(40px,6.6vw,84px);line-height:.98;letter-spacing:-.04em;margin:14px 0 14px}
+html[lang=ja] .intro h1{letter-spacing:-.02em;line-height:1.08}
+.intro h1 em,.gs-copy h2 em{font-family:var(--serif);font-style:italic;font-weight:700;letter-spacing:-.02em;
+  background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.08em}
+.intro p{font-size:clamp(15px,1.5vw,18px);opacity:.85;max-width:30em;margin:0 auto;line-height:1.45}
+
+.giftwrap{position:relative;z-index:2;margin-top:clamp(20px,4.5vh,52px);width:300px;height:260px;display:flex;justify-content:center;align-items:flex-end}
+/* first sunrise behind the box, the sea in front of the sun */
+.sun{position:absolute;left:50%;bottom:-40px;width:330px;height:330px;margin-left:-165px;border-radius:50%;pointer-events:none;z-index:-2;
+  background:radial-gradient(circle,#FFE38A 0%,#F8BC00 38%,#F08A24 62%,rgba(200,50,58,.0) 72%);filter:blur(2px);opacity:.95}
+.glow{position:absolute;left:50%;bottom:-160px;width:900px;height:560px;margin-left:-450px;pointer-events:none;z-index:-3;
+  background:radial-gradient(closest-side,rgba(248,188,0,.36),rgba(200,50,58,.18) 55%,transparent)}
+.sea{position:absolute;left:50%;top:calc(100% + 6px);width:200vw;margin-left:-100vw;height:100vh;pointer-events:none;z-index:-1;
+  background-color:var(--sea);background-image:var(--pat-sea);background-size:56px 28px;box-shadow:0 -1px 0 rgba(255,227,138,.5)}
+.sea::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,69,68,0) 0%,rgba(5,41,42,.55) 40%,#05292A 85%)}
+.dropin{animation:dropin 1.1s cubic-bezier(.3,1.5,.5,1) .25s both}
+@keyframes dropin{from{transform:translateY(-110vh) rotate(-8deg)}}
+.gift{position:relative;font-size:var(--gs,17px);width:16em;height:13em;cursor:pointer;outline:none;
+  animation:wiggle 3.2s ease-in-out 1.6s infinite;transform-origin:50% 100%}
+.gift:focus-visible{outline:3px solid var(--gold);outline-offset:8px;border-radius:12px}
+.gift:hover .g-lid{transform:translateY(-.5em) rotate(-2deg)}
+@keyframes wiggle{0%,62%,100%{transform:rotate(0)}66%{transform:rotate(-4deg)}70%{transform:rotate(4deg)}74%{transform:rotate(-3deg)}78%{transform:rotate(2deg)}82%{transform:rotate(0)}}
+.g-shadow{position:absolute;left:.5em;right:.5em;bottom:-.9em;height:1.6em;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.6),transparent)}
+.g-box,.g-lid{background-color:var(--teal)}
+.g-box{position:absolute;left:1em;bottom:0;width:14em;height:9.6em;border-radius:.5em;overflow:hidden;
+  background-image:var(--pat-paper),linear-gradient(180deg,#00ADA9 0%,#007B78 100%);background-size:3.4em 1.7em,auto;
+  box-shadow:inset 0 -1.2em 1.6em rgba(0,0,0,.25),0 .6em 1.4em rgba(0,0,0,.5),inset 0 0 0 .08em rgba(255,255,255,.12)}
+.rib-v{position:absolute;top:0;bottom:0;left:50%;width:2.3em;transform:translateX(-50%);
+  background:linear-gradient(90deg,#B5480F,#E2641A 18%,#C8323A 30%,#F8BC00 42%,#FFE38A 50%,#F8BC00 58%,#C8323A 70%,#E2641A 82%,#B5480F)}
+.rib-h{position:absolute;left:0;right:0;top:42%;height:2.1em;
+  background:linear-gradient(180deg,#B5480F,#E2641A 18%,#C8323A 30%,#F8BC00 42%,#FFE38A 50%,#F8BC00 58%,#C8323A 70%,#E2641A 82%,#B5480F)}
+.g-lid{position:absolute;left:0;bottom:9.2em;width:16em;height:3.3em;border-radius:.45em;z-index:3;
+  background-image:var(--pat-paper),linear-gradient(180deg,#14BDB8,#009893);background-size:3.4em 1.7em,auto;
+  box-shadow:0 .35em .6em rgba(0,0,0,.4);transition:transform .25s ease}
+.bow{position:absolute;left:50%;bottom:2.8em;width:8.4em;transform:translateX(-50%);z-index:2;filter:drop-shadow(0 .2em .2em rgba(0,0,0,.35))}
+.g-blos{position:absolute;left:50%;bottom:4.25em;width:2.4em;height:2.4em;margin-left:-1.2em;z-index:3;background:var(--img-blos-w) center/contain no-repeat}
+.g-tag{position:absolute;right:-3em;top:5.2em;z-index:4;background:var(--cream);color:var(--ink);font-size:.62em;font-weight:700;
+  padding:.7em .9em .7em 1.5em;border-radius:.3em .5em .5em .3em;transform:rotate(11deg);line-height:1.3;box-shadow:0 .3em .6em rgba(0,0,0,.35);
+  clip-path:polygon(.9em 0,100% 0,100% 100%,.9em 100%,0 50%)}
+.g-tag::before{content:"";position:absolute;left:.7em;top:50%;width:.45em;height:.45em;margin-top:-.22em;border-radius:50%;background:var(--ink)}
+.g-tag b{display:block;font-family:var(--serif);font-style:italic;font-weight:700;font-size:1.25em;color:var(--teal);white-space:nowrap}
+.hint{position:relative;z-index:2;margin-top:34px;margin-bottom:70px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.hint button{background:var(--gold);color:var(--ink);font-weight:800;font-size:16px;padding:14px 26px;border-radius:999px;
+  box-shadow:0 10px 30px rgba(248,188,0,.38);animation:pulse 2s ease-in-out infinite}
+.hint button:hover{background:var(--gold2)}
+.hint small{font-size:12.5px;opacity:.75}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
+
+.rays{position:absolute;left:50%;bottom:120px;width:620px;height:620px;margin-left:-310px;margin-bottom:-310px;pointer-events:none;
+  opacity:0;transform:scale(.1);transition:opacity .5s,transform .8s cubic-bezier(.2,.9,.3,1)}
+.rays svg{width:100%;height:100%;animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.mini{position:absolute;left:50%;bottom:90px;width:108px;height:138px;margin-left:-54px;border-radius:12px;padding:12px;display:flex;flex-direction:column;justify-content:flex-end;
+  opacity:0;transform:translateY(20px) scale(.3);transition:transform .7s cubic-bezier(.2,1.5,.4,1),opacity .3s;box-shadow:0 14px 30px rgba(0,0,0,.4);z-index:1}
+.mini b{font-weight:900;font-size:34px;line-height:.9;letter-spacing:-.04em;white-space:nowrap}
+.mini span{font-size:11.5px;font-weight:700;line-height:1.15;margin-top:6px}
+.mini.m1{background:var(--beni);color:var(--cream)} .mini.m1 b{color:var(--gold2)}
+.mini.m2{background:var(--gold);color:var(--ink)}
+.mini.m3{background:var(--cream);color:var(--ink);width:124px;margin-left:-62px} .mini.m3 b{color:var(--teal);font-size:24px}
+.scene.opened .gift{animation:none}
+.scene.opened .g-lid{transform:translate(-3em,-11em) rotate(-30deg);opacity:0;transition:transform .7s cubic-bezier(.3,.7,.2,1),opacity .4s .45s}
+.scene.opened .rays{opacity:.9;transform:scale(1)}
+.scene.opened .mini{opacity:1}
+.scene.opened .mini.m1{transform:translate(-124px,-150px) rotate(-12deg);transition-delay:.25s}
+.scene.opened .mini.m2{transform:translate(0,-190px) rotate(2deg);transition-delay:.35s}
+.scene.opened .mini.m3{transform:translate(124px,-140px) rotate(12deg);transition-delay:.45s}
+.scene.opened .hint,.scene.opened .intro{opacity:.15;transition:opacity .5s}
+#confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9}
+
+/* ───────── story ───────── */
+.storywrap{position:fixed;inset:0;z-index:10;display:flex;align-items:center;justify-content:center;
+  background:rgba(5,41,42,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:0;visibility:hidden;transition:opacity .45s,visibility .45s}
+.storywrap.on{opacity:1;visibility:visible}
+.story{--H:min(92vh,880px);height:var(--H);width:calc(var(--H)*9/16);max-width:100vw;position:relative;border-radius:22px;overflow:hidden;
+  container-type:size;transform:scale(.6) translateY(30%);transition:transform .6s cubic-bezier(.2,.9,.25,1);box-shadow:0 40px 100px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.06);
+  user-select:none;-webkit-user-select:none;touch-action:manipulation}
+.storywrap.on .story{transform:none}
+.side{position:absolute;top:50%;margin-top:-24px;width:48px;height:48px;border-radius:50%;background:rgba(255,248,234,.12);display:grid;place-items:center;z-index:2;font-size:22px}
+.side:hover{background:rgba(255,248,234,.22)}
+.side.prev{right:calc(50% + var(--sw)/2 + 20px)} .side.next{left:calc(50% + var(--sw)/2 + 20px)}
+@media (max-width:640px){
+  .story{--H:100dvh;width:100vw;height:100dvh;border-radius:0}
+  .side{display:none}
+}
+#sspark{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.bars{position:absolute;top:3cqw;left:3.6cqw;right:3.6cqw;display:flex;gap:1cqw;z-index:6}
+.pb{flex:1;height:.75cqw;min-height:3px;border-radius:9px;background:rgba(255,255,255,.3);overflow:hidden}
+.pb i{display:block;height:100%;width:0;background:#fff;border-radius:9px}
+.shead{position:absolute;top:6.4cqw;left:4.4cqw;right:3cqw;display:flex;align-items:center;gap:1.6cqw;z-index:6;font-size:3.3cqw;font-weight:700}
+.nmark{height:5.4cqw;width:auto;display:block;margin-right:1.4cqw}
+.nmark.dk{display:none}
+.shead .sp{flex:1}
+.shead .ttl{white-space:nowrap;opacity:.85}
+@container (max-width:360px){.shead .ttl{display:none}}
+.shead > button{width:8.4cqw;height:8.4cqw;border-radius:50%;display:grid;place-items:center;font-size:4cqw}
+.shead > button:hover{background:rgba(255,255,255,.14)}
+.story.light .pb{background:rgba(5,41,42,.16)} .story.light .pb i{background:var(--ink)}
+.story.light .shead{color:var(--ink)}
+.story.light .nmark.lt{display:none} .story.light .nmark.dk{display:block}
+.taps{position:absolute;inset:0;z-index:1}
+
+.card{position:absolute;inset:0;padding:19cqw 7.5cqw 8cqw;display:flex;flex-direction:column;overflow:hidden;
+  opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s;pointer-events:none}
+.card.on{opacity:1;visibility:visible}
+.card a,.card button{pointer-events:auto}
+.card > *{position:relative;z-index:2}
+.card > .deco{position:absolute;inset:0;z-index:0;pointer-events:none}
+.card::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background-image:var(--pat);background-size:var(--ps,22cqw);opacity:var(--po,.14)}
+.bg-night{background:radial-gradient(130% 80% at 50% 0%,#0B4A49 0%,#05292A 70%);color:var(--cream);--pat:var(--pat-blos);--po:.1}
+.bg-teal{background:linear-gradient(170deg,#00ADA9 0%,#006966 100%);color:var(--cream);--pat:var(--pat-blos);--po:.16}
+.bg-beni{background:linear-gradient(170deg,#C8323A 0%,#8E1B26 100%);color:var(--cream);--pat:var(--pat-gold);--po:.2}
+.bg-deep{background:var(--night);color:var(--cream);--pat:var(--pat-sea2);--po:.08;--ps:16cqw}
+.bg-paper{background:var(--paper);color:var(--ink);--pat:var(--pat-paperc);--po:.6;--ps:30cqw}
+.bg-gold{background:linear-gradient(160deg,#FFE38A 0%,#F8BC00 55%,#F0A400 100%);color:var(--ink);--pat:var(--pat-blos);--po:.3}
+.lbl{font-size:3.4cqw;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.h{font-weight:900;font-size:10.4cqw;line-height:.98;letter-spacing:-.04em}
+html[lang=ja] .h{letter-spacing:-.02em;line-height:1.12}
+.h em,.p em{font-family:var(--serif);font-style:italic;font-weight:700;letter-spacing:-.015em}
+.p{font-size:4.5cqw;line-height:1.36;font-weight:500}
+.giant{font-weight:900;line-height:.78;letter-spacing:-.07em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.gtxt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.05em}
+.chip{display:inline-flex;align-items:center;gap:1.4cqw;font-weight:800;font-size:3.6cqw;padding:1.6cqw 3cqw;border-radius:99px}
+.src{font-size:2.9cqw;opacity:.7;line-height:1.35}
+.mt1{margin-top:3cqw}.mt2{margin-top:5cqw}.mt3{margin-top:8cqw}.auto{margin-top:auto}
+.card.on .rv{animation:rise .75s cubic-bezier(.2,.85,.2,1) both;animation-delay:calc(var(--d,0)*1ms)}
+@keyframes rise{from{opacity:0;transform:translateY(7cqw)}}
+.card.on .pop{animation:pop .8s cubic-bezier(.2,1.6,.4,1) both;animation-delay:calc(var(--d,0)*1ms)}
+@keyframes pop{from{opacity:0;transform:scale(.4) rotate(-8deg)}}
+.spinme{animation:spin 30s linear infinite}
+.float{animation:float 5s ease-in-out infinite}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -1.6cqw}}
+
+.c1 .h{font-size:12.4cqw}
+html[lang=ja] .c1 .h{font-size:10.6cqw}
+.c1 .tagline{font-family:var(--serif);font-style:italic;font-weight:700;font-size:5.8cqw;line-height:1.2;color:#FFE38A}
+/* a wall of their own App Store screenshots */
+.wall{position:absolute!important;z-index:1!important;left:-24cqw;right:-24cqw;bottom:-32cqw;height:92cqw;transform:rotate(-9deg);
+  display:grid;grid-template-columns:repeat(5,1fr);gap:2.2cqw;align-content:end;pointer-events:none}
+.wall img{width:100%;aspect-ratio:9/14;object-fit:cover;object-position:50% 0;border-radius:1.8cqw;display:block;box-shadow:0 1.6cqw 3cqw rgba(0,0,0,.45)}
+.card.on .wall img{animation:tile .9s cubic-bezier(.2,.85,.2,1) both;animation-delay:calc(var(--d,0)*1ms)}
+@keyframes tile{from{opacity:0;transform:translateY(10cqw) scale(.9)}}
+.fade{position:absolute!important;z-index:1!important;left:0;right:0;pointer-events:none}
+@container (max-aspect-ratio:1/2){.wall{bottom:-12cqw}}
+.c1 .fade{top:0;height:122cqw;background:linear-gradient(180deg,#009893 0%,rgba(0,140,136,.97) 72%,rgba(0,120,117,0) 100%)}
+.rows{list-style:none;margin-top:4cqw;display:flex;flex-direction:column;gap:2.6cqw}
+.rows li{display:flex;align-items:baseline;gap:4cqw;border-top:.35cqw solid rgba(255,248,234,.18);padding-top:2.6cqw}
+.rows .n{font-weight:900;font-size:12cqw;line-height:.8;letter-spacing:-.05em;color:var(--gold);width:15cqw;flex:none;font-variant-numeric:tabular-nums}
+.rows li > span:last-child{font-size:4cqw;line-height:1.3;font-weight:600}
+.want{margin-top:4cqw;font-size:3.5cqw;line-height:1.35;font-weight:600;padding:3cqw 3.6cqw;border-radius:3cqw;background:rgba(255,248,234,.08);box-shadow:inset 0 0 0 .3cqw rgba(248,188,0,.35)}
+.want b{color:var(--gold)}
+.ideas{list-style:none;margin-top:5cqw;display:flex;flex-direction:column}
+.ideas li{display:flex;align-items:baseline;gap:3cqw;padding:3.1cqw 0;border-top:.35cqw solid rgba(5,41,42,.14)}
+.ideas li:last-child{border-bottom:.35cqw solid rgba(5,41,42,.14)}
+.ideas .n{font-weight:900;font-size:4cqw;color:var(--teal);width:6cqw;flex:none}
+.ideas b{flex:1;font-weight:800;font-size:4.3cqw;line-height:1.15;letter-spacing:-.01em}
+.ideas i{font-style:normal;font-weight:800;font-size:3.1cqw;white-space:nowrap;background:var(--teal);color:#fff;padding:1cqw 2.2cqw;border-radius:99px}
+.phone{position:absolute;z-index:1;width:38cqw;right:-7cqw;bottom:-24cqw;transform:rotate(-7deg);filter:drop-shadow(0 4cqw 6cqw rgba(0,0,0,.5))}
+.phone.shot{border-radius:5cqw;border:1.6cqw solid #0d0d0d;background:#0d0d0d}
+@container (max-aspect-ratio:1/2){.phone{width:44cqw!important;right:-4cqw;bottom:-14cqw!important}}
+.math{font-weight:800;font-size:4.7cqw;line-height:1.35;white-space:nowrap}
+.quote{font-family:'Noto Serif JP',serif;font-weight:700;font-size:5cqw;line-height:1.36}
+.tr{font-family:var(--serif);font-style:italic;font-weight:600;font-size:4.2cqw;line-height:1.3;opacity:.92;margin-top:1.6cqw}
+.tr small{font-family:var(--sans);font-style:normal;font-weight:800;font-size:2.7cqw;letter-spacing:.08em;text-transform:uppercase;opacity:.75;margin-right:1.4cqw}
+html[lang=ja] .tr{display:none}
+.qby{font-size:3.1cqw;font-weight:700;opacity:.7;margin-top:1.4cqw}
+.pig{position:absolute!important;top:17.5cqw;right:7cqw;width:17cqw;height:17cqw;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1.2cqw rgba(255,248,234,.9),0 3cqw 5cqw rgba(0,0,0,.35)}
+.btns{display:flex;flex-direction:column;gap:2.2cqw;margin-top:4.5cqw}
+.btn{display:flex;justify-content:space-between;align-items:center;text-decoration:none;font-weight:800;font-size:4.4cqw;padding:3.5cqw 5cqw;border-radius:99px;background:var(--gold);color:var(--ink)}
+.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 .5cqw rgba(255,255,255,.55)}
+.btn:hover{transform:translateY(-.4cqw)}
+.replay{font-size:3.4cqw;font-weight:700;opacity:.85;text-decoration:underline;margin-top:3cqw;align-self:flex-start}
+.sprig{display:block;width:calc(100% + 15cqw);height:14cqw;margin:-4cqw -7.5cqw 0}
+.yoi{font-family:'Noto Serif JP',serif;font-weight:700;font-size:5.4cqw;color:#FFE38A;letter-spacing:.06em}
+
+@media (prefers-reduced-motion:reduce){
+  .gift,.hint button,.blos,.spinme,.float,.rays svg,.dropin{animation:none!important}
+}
+
+/* ───────── GIF stage (?gif, ?gif&sq): every motion on one 6.4 s loop ───────── */
+#gifStage{display:none}
+body.gifmode{background:#000}
+body.gifmode > *:not(#gifStage){display:none!important}
+body.gifmode #gifStage{display:block;position:fixed;left:0;top:0;width:600px;height:400px;overflow:hidden;
+  background:radial-gradient(120% 110% at 75% 0%,#0B4A49 0%,#073536 52%,#05292A 100%);font-family:var(--sans);color:var(--cream)}
+body.gifmode.sq #gifStage{height:600px;background:radial-gradient(110% 90% at 50% 0%,#0B4A49 0%,#073536 52%,#05292A 100%)}
+#gifStage *{animation-duration:6.4s;animation-iteration-count:infinite;animation-timing-function:linear}
+.gs-petal{position:absolute;top:-10px;width:var(--s);height:calc(var(--s)*.72);border-radius:60% 40% 60% 40%;background:var(--c);opacity:0;animation-name:gsfall!important;animation-duration:var(--du)!important}
+@keyframes gsfall{0%{transform:translate(0,0) rotate(0);opacity:0}10%{opacity:var(--o)}85%{opacity:var(--o)}100%{transform:translate(var(--dx),var(--fall)) rotate(var(--rot));opacity:0}}
+.gs-branch{position:absolute;inset:0 0 auto 0;height:110px;z-index:1}
+.gs-branch svg{position:absolute;top:0;overflow:visible}
+.gs-blos{position:absolute;width:var(--s);height:var(--s);transform:translate(-50%,-50%) rotate(var(--r,0deg));background:var(--img) center/contain no-repeat;
+  animation-name:gsbr!important;animation-duration:3.2s!important;animation-delay:var(--dl)!important;animation-timing-function:ease-in-out!important;animation-direction:alternate!important}
+@keyframes gsbr{to{transform:translate(-50%,-50%) scale(1.12) rotate(calc(var(--r,0deg) + 12deg))}}
+.gs-glow{position:absolute;left:472px;bottom:-140px;width:560px;height:420px;margin-left:-280px;z-index:1;background:radial-gradient(closest-side,rgba(248,188,0,.34),rgba(200,50,58,.16) 55%,transparent)}
+.gs-sun{position:absolute;left:472px;bottom:6px;width:210px;height:210px;margin-left:-105px;border-radius:50%;z-index:1;
+  background:radial-gradient(circle,#FFE38A 0%,#F8BC00 38%,#F08A24 62%,rgba(200,50,58,0) 72%)}
+.gs-sea{position:absolute;left:0;right:0;bottom:0;height:52px;z-index:1;background-color:var(--sea);background-image:var(--pat-sea);background-size:40px 20px;box-shadow:0 -1px 0 rgba(255,227,138,.5)}
+.gs-sea::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,69,68,0),rgba(5,41,42,.75))}
+.gs-logo{position:absolute;left:38px;top:62px;height:24px;z-index:3}
+.gs-copy{position:absolute;left:38px;top:104px;width:330px;z-index:3}
+.gs-copy .k{font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.gs-copy h2{font-weight:900;font-size:46px;line-height:.95;letter-spacing:-.04em;margin:12px 0 12px}
+.gs-copy p{font-size:14.5px;line-height:1.4;opacity:.9}
+.gs-pill{display:inline-block;margin-top:16px;background:var(--gold);color:var(--ink);font-weight:800;font-size:14.5px;padding:11px 20px;border-radius:99px;box-shadow:0 8px 22px rgba(248,188,0,.38);
+  animation-name:gspulse!important;animation-duration:1.6s!important;animation-timing-function:ease-in-out!important}
+@keyframes gspulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.gs-from{position:absolute;left:38px;bottom:16px;font-size:11px;font-weight:800;color:var(--cream);opacity:.85;letter-spacing:.02em;z-index:3}
+.gs-gw{position:absolute;left:392px;bottom:42px;width:160px;height:140px;z-index:2}
+body.sq .gs-logo{left:50%;margin-left:-30px;top:58px}
+body.sq .gs-copy{left:0;right:0;top:98px;width:auto;text-align:center}
+body.sq .gs-copy h2{font-size:52px;margin:12px 0 10px}
+body.sq .gs-copy p{max-width:500px;margin:0 auto}
+body.sq .gs-pill{margin-top:14px}
+body.sq .gs-gw{left:220px;bottom:46px}
+body.sq .gs-sun,body.sq .gs-glow{left:300px}
+body.sq .gs-sun{bottom:14px}
+body.sq .gs-sea{height:62px}
+body.sq .gs-from{left:0;right:0;text-align:center;bottom:16px}
+.gs-gw .gift{--gs:10px;animation:gswig 6.4s linear infinite}
+@keyframes gswig{0%,8.59%{transform:rotate(0)}10.16%{transform:rotate(-4deg)}11.72%{transform:rotate(4deg)}13.28%{transform:rotate(-3deg)}14.84%{transform:rotate(2deg)}16.41%,21.09%{transform:rotate(0)}22.66%{transform:rotate(-3deg)}24.22%{transform:rotate(3deg)}25.78%,100%{transform:rotate(0)}}
+.gs-gw .g-lid{animation-name:gslid!important;transition:none}
+@keyframes gslid{
+  0%,29.69%{transform:none;opacity:1;animation-timing-function:cubic-bezier(.3,.7,.2,1)}
+  38.28%{transform:translate(-50px,-120px) rotate(-30deg);opacity:1}
+  42.19%,89.06%{transform:translate(-56px,-140px) rotate(-34deg);opacity:0}
+  89.84%{transform:translate(0,-90px);opacity:0;animation-timing-function:cubic-bezier(.5,0,.75,0)}
+  90.63%{opacity:1}
+  94.53%{transform:translate(0,0)}
+  96.09%{transform:translate(0,-6px)}
+  97.66%,100%{transform:none;opacity:1}}
+.gs-gw .g-tag{font-size:.6em}
+.gs-rays{position:absolute;left:80px;top:40px;width:420px;height:420px;margin:-210px 0 0 -210px;animation-name:gsrays!important}
+@keyframes gsrays{0%,29.69%{opacity:0;transform:scale(.1) rotate(0)}36.72%{opacity:.85;transform:scale(1) rotate(6deg)}89.06%{opacity:.85;transform:scale(1) rotate(40deg)}93.75%,100%{opacity:0;transform:scale(.2) rotate(46deg)}}
+.gs-card{position:absolute;left:50%;bottom:40px;width:78px;height:100px;margin-left:-39px;border-radius:9px;padding:9px;display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 10px 22px rgba(0,0,0,.45);opacity:0}
+.gs-card b{font-weight:900;font-size:30px;line-height:.9;letter-spacing:-.04em;white-space:nowrap}
+.gs-card span{font-size:9px;font-weight:800;line-height:1.15;margin-top:4px}
+.gs-c1{background:var(--beni);color:var(--cream);animation-name:gsc1!important} .gs-c1 b{color:var(--gold2);font-size:24px}
+.gs-c2{background:var(--gold);color:var(--ink);animation-name:gsc2!important}
+.gs-c3{background:var(--cream);color:var(--ink);animation-name:gsc3!important;width:88px;margin-left:-44px} .gs-c3 b{color:var(--teal);font-size:16px}
+@keyframes gsc1{0%,31.25%{opacity:0;transform:translateY(10px) scale(.3)}32%{opacity:1;animation-timing-function:cubic-bezier(.2,1.5,.4,1)}40.63%,85.94%{opacity:1;transform:translate(-80px,-112px) rotate(-12deg)}91.41%,100%{opacity:0;transform:translateY(10px) scale(.3)}}
+@keyframes gsc2{0%,33.59%{opacity:0;transform:translateY(10px) scale(.3)}34.4%{opacity:1;animation-timing-function:cubic-bezier(.2,1.5,.4,1)}42.97%,85.94%{opacity:1;transform:translate(0,-142px) rotate(2deg)}91.41%,100%{opacity:0;transform:translateY(10px) scale(.3)}}
+@keyframes gsc3{0%,35.94%{opacity:0;transform:translateY(10px) scale(.3)}36.7%{opacity:1;animation-timing-function:cubic-bezier(.2,1.5,.4,1)}45.31%,85.94%{opacity:1;transform:translate(76px,-104px) rotate(12deg)}91.41%,100%{opacity:0;transform:translateY(10px) scale(.3)}}
+.gs-conf{position:absolute;left:80px;top:46px;width:var(--w);height:var(--h);background:var(--c);border-radius:1px;opacity:0;animation-name:gsconf!important}
+@keyframes gsconf{0%,30.47%{opacity:0;transform:translate(0,0) rotate(0)}31.2%{opacity:1;animation-timing-function:cubic-bezier(.1,.7,.3,1)}
+  42.19%{transform:translate(var(--x),var(--y)) rotate(calc(var(--r)*.4));animation-timing-function:cubic-bezier(.5,0,.8,.6)}
+  84.38%{opacity:1}87.5%,100%{opacity:0;transform:translate(calc(var(--x)*1.35),calc(var(--y) + 290px)) rotate(var(--r))}}
+</style>
+</head>
+<body>
+
+<!-- ───────── the gift ───────── -->
+<main class="scene" id="scene">
+  <canvas id="spark" aria-hidden="true"></canvas>
+  <div class="branch" id="branch" aria-hidden="true"></div>
+  <div class="intro">
+    <div class="kick" data-k="kick"></div>
+    <h1 data-k="h1"></h1>
+    <p data-k="introP"></p>
+  </div>
+  <div class="giftwrap">
+    <div class="glow" aria-hidden="true"></div>
+    <div class="sun" aria-hidden="true"></div>
+    <div class="sea" aria-hidden="true"></div>
+    <div class="rays" aria-hidden="true"><svg viewBox="-100 -100 200 200" id="raysSvg"></svg></div>
+    <div class="mini m1" aria-hidden="true"><b data-k="mini1n"></b><span data-k="mini1"></span></div>
+    <div class="mini m2" aria-hidden="true"><b data-k="mini2n"></b><span data-k="mini2"></span></div>
+    <div class="mini m3" aria-hidden="true"><b data-k="mini3n"></b><span data-k="mini3"></span></div>
+    <div class="dropin">
+    <div class="gift" id="gift" role="button" tabindex="0" aria-label="Open the gift">
+      <div class="g-shadow"></div>
+      <div class="g-box"><i class="rib-h"></i><i class="rib-v"></i></div>
+      <div class="g-lid"><i class="rib-v"></i>
+        <svg class="bow" viewBox="0 0 120 72" aria-hidden="true">
+          <defs><linearGradient id="bg1" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#FFE38A"/><stop offset=".55" stop-color="#F8BC00"/><stop offset="1" stop-color="#E2641A"/></linearGradient></defs>
+          <path d="M57 54 L40 72 L49 72 L60 58 Z M63 54 L80 72 L71 72 L60 58 Z" fill="#C8323A"/>
+          <path d="M60 50 C34 6 2 14 10 42 C16 62 44 60 60 50 Z" fill="url(#bg1)"/>
+          <path d="M60 50 C86 6 118 14 110 42 C104 62 76 60 60 50 Z" fill="url(#bg1)"/>
+          <path d="M60 50 C42 26 24 24 22 38" stroke="#B5480F" stroke-width="2.5" fill="none" opacity=".55"/>
+          <path d="M60 50 C78 26 96 24 98 38" stroke="#B5480F" stroke-width="2.5" fill="none" opacity=".55"/>
+          <ellipse cx="60" cy="51" rx="10" ry="9" fill="#C8323A" stroke="#8E1B26" stroke-width="2"/>
+        </svg>
+      </div>
+      <div class="g-tag"><b>To: booco</b>From: Adapty</div>
+    </div>
+    </div>
+  </div>
+  <div class="hint">
+    <button id="openBtn" data-k="openBtn"></button>
+    <small data-k="openSmall"></small>
+  </div>
+  <div class="bar">
+    <span class="brand" data-k="brand"></span>
+    <span class="sp"></span>
+    <span class="lang"><a href="?lang=en" data-l="en">EN</a><a href="?lang=ja" data-l="ja">日本語</a></span>
+    <a class="skip" href="./" data-k="skip"></a>
+  </div>
+</main>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<!-- ───────── the story ───────── -->
+<div class="storywrap" id="wrap" aria-hidden="true">
+  <button class="side prev" id="sPrev" aria-label="Previous card">‹</button>
+  <div class="story" id="story" role="region" aria-label="booco Wrapped 2026">
+    <div class="bars" id="bars"></div>
+    <div class="shead">
+      <img class="nmark lt" src="assets/brand/logo-white.svg" alt="booco"><img class="nmark dk" src="assets/brand/logo-1.svg" alt="">
+      <span class="ttl">Wrapped 2026</span><span class="sp"></span>
+      <button id="pauseBtn" aria-label="Pause">❚❚</button>
+      <button id="closeBtn" aria-label="Close">✕</button>
+    </div>
+    <div class="taps" id="taps"></div>
+
+    <!-- 1 · intro -->
+    <section class="card bg-teal c1" data-ms="6500">
+      <div class="wall" aria-hidden="true">
+        <img src="assets/crop/st-1.jpg" alt="" style="--d:200"><img src="assets/crop/st-2.jpg" alt="" style="--d:260"><img src="assets/crop/st-3.jpg" alt="" style="--d:320"><img src="assets/crop/st-4.jpg" alt="" style="--d:380"><img src="assets/crop/st-5.jpg" alt="" style="--d:440">
+        <img src="assets/crop/st-6.jpg" alt="" style="--d:300"><img src="assets/crop/st-7.jpg" alt="" style="--d:360"><img src="assets/crop/st-8.jpg" alt="" style="--d:420"><img src="assets/crop/st-1.jpg" alt="" style="--d:480;object-position:50% 60%"><img src="assets/crop/st-3.jpg" alt="" style="--d:540;object-position:50% 70%">
+      </div>
+      <div class="fade" aria-hidden="true"></div>
+      <div class="lbl rv" style="color:#FFE38A">booco Wrapped · 2026</div>
+      <div class="h mt2 rv" style="--d:120" data-k="c1h"></div>
+      <div class="tagline mt2 rv" style="--d:260" data-k="c1t"></div>
+      <div class="p mt2 rv" style="--d:420;opacity:.92;max-width:76cqw" data-k="c1p"></div>
+    </section>
+
+    <!-- 2 · what learners love -->
+    <section class="card bg-night" data-ms="9000">
+      <div class="lbl rv" style="color:var(--gold)" data-k="c2l"></div>
+      <div class="giant mt2 pop" style="font-size:32cqw;--d:150"><span class="gtxt" data-count="4.5" data-dec="1">4.5</span><span style="color:var(--gold);font-size:.55em;vertical-align:.5em;letter-spacing:0">★</span></div>
+      <div class="p mt1 rv" style="--d:300" data-k="c2p"></div>
+      <div class="quote mt2 rv" style="--d:450">「boocoは名前とは裏腹にブーイングする点が無い素晴らしいアプリ。」</div>
+      <div class="tr rv" style="--d:480"><small data-k="ours"></small><span data-k="q1"></span></div>
+      <div class="qby rv" style="--d:500" data-k="q1by"></div>
+      <div class="quote mt2 rv" style="--d:560">「もっと早くから出会えたら良かったと思うほど画期的なアプリです」</div>
+      <div class="tr rv" style="--d:590"><small data-k="ours"></small><span data-k="q2"></span></div>
+      <div class="qby rv" style="--d:620" data-k="q2by"></div>
+      <div class="p auto rv" style="--d:760;font-weight:700;font-size:3.9cqw;padding-top:3cqw" data-k="c2e"></div>
+    </section>
+
+    <!-- 3 · what the year said -->
+    <section class="card bg-deep" data-ms="10000">
+      <div class="lbl rv" style="color:var(--gold)" data-k="c3l"></div>
+      <div class="h mt1 rv" style="--d:100;font-size:9.6cqw" data-k="c3h"></div>
+      <ol class="rows">
+        <li class="rv" style="--d:250"><span class="n" data-count="20">20</span><span data-k="c3a"></span></li>
+        <li class="rv" style="--d:380"><span class="n" data-count="18">18</span><span data-k="c3b"></span></li>
+        <li class="rv" style="--d:510"><span class="n" data-count="14">14</span><span data-k="c3c"></span></li>
+        <li class="rv" style="--d:640"><span class="n" data-count="12">12</span><span data-k="c3d"></span></li>
+      </ol>
+      <div class="want rv" style="--d:760" data-k="c3w"></div>
+      <div class="src auto rv" style="--d:850" data-k="c3s"></div>
+    </section>
+
+    <!-- 4 · before the first launch -->
+    <section class="card bg-paper" data-ms="8000" data-light>
+      <div class="lbl rv" style="color:var(--teal)" data-k="c4l"></div>
+      <div class="giant mt2 pop" style="font-size:56cqw;color:var(--teal);--d:200">3</div>
+      <div class="h mt1 rv" style="--d:350;font-size:7.6cqw;max-width:54cqw" data-k="c4h"></div>
+      <div class="p mt2 rv" style="--d:500;max-width:50cqw;font-size:3.9cqw" data-k="c4p"></div>
+      <div class="src auto rv" style="--d:650;max-width:50cqw;opacity:.75" data-k="c4s"></div>
+      <img class="phone shot float rv" style="--d:300" src="assets/crop/st-1.jpg" alt="">
+    </section>
+
+    <!-- 5 · prices -->
+    <section class="card bg-beni" data-ms="9000">
+      <div class="lbl rv" style="color:#FFE38A" data-k="c5l"></div>
+      <div class="math mt2 rv" style="--d:100" data-k="c5m"></div>
+      <div class="giant mt2 pop" style="font-size:34cqw;--d:250"><span class="gtxt"><span data-count="40">40</span>%</span></div>
+      <div class="h rv" style="--d:350;font-size:7.4cqw;max-width:56cqw" data-k="c5h"></div>
+      <div class="p mt2 rv" style="--d:450;max-width:50cqw;font-size:4cqw" data-k="c5p"></div>
+      <div class="mt2 rv" style="--d:550"><span class="chip" style="background:var(--gold);color:var(--ink)" data-k="i3c"></span></div>
+      <div class="src auto rv" style="--d:650;max-width:50cqw" data-k="c5s"></div>
+      <img class="phone float rv" style="--d:300" src="assets/hero/paywall-a.png" alt="">
+    </section>
+
+    <!-- 6 · five ideas -->
+    <section class="card bg-paper" data-ms="9500" data-light>
+      <div class="lbl rv" style="color:var(--teal)" data-k="c6l"></div>
+      <div class="h mt1 rv" style="--d:100" data-k="c6h"></div>
+      <ol class="ideas">
+        <li class="rv" style="--d:250"><span class="n">01</span><b data-k="i1"></b><i data-k="i1r"></i></li>
+        <li class="rv" style="--d:350"><span class="n">02</span><b data-k="i2"></b><i data-k="i2r"></i></li>
+        <li class="rv" style="--d:450"><span class="n">03</span><b data-k="i3"></b><i data-k="i3r"></i></li>
+        <li class="rv" style="--d:550"><span class="n">04</span><b data-k="i4"></b><i data-k="i4r"></i></li>
+        <li class="rv" style="--d:650"><span class="n">05</span><b data-k="i5"></b><i data-k="i5r"></i></li>
+      </ol>
+      <div class="src auto rv" style="--d:800" data-k="c6s"></div>
+    </section>
+
+    <!-- 7 · biggest gift -->
+    <section class="card bg-night" data-ms="8500">
+      <div class="lbl rv" style="color:var(--gold)" data-k="c7l"></div>
+      <div class="h mt1 rv" style="--d:100;font-size:9.4cqw" data-k="c7h"></div>
+      <div class="giant mt2 pop" style="font-size:17.5cqw;--d:250;letter-spacing:-.05em"><span class="gtxt" data-k="r1020"></span></div>
+      <div class="p rv" style="--d:300;font-weight:800" data-k="trials"></div>
+      <div class="p mt2 rv" style="--d:450;max-width:52cqw;font-size:4.2cqw" data-k="c7p"></div>
+      <img class="phone float rv" style="--d:300" src="assets/hero/win-a.png" alt="">
+    </section>
+
+    <!-- 8 · one question -->
+    <section class="card bg-teal" data-ms="8500">
+      <div class="lbl rv" style="color:#FFE38A" data-k="c8l"></div>
+      <div class="h mt1 rv" style="--d:100;font-size:9.4cqw" data-k="c8h"></div>
+      <div class="giant mt2 pop" style="font-size:17.5cqw;color:#FFE38A;--d:250;letter-spacing:-.05em" data-k="r820"></div>
+      <div class="p rv" style="--d:300;font-weight:800" data-k="trials"></div>
+      <div class="p mt2 rv" style="--d:450;max-width:52cqw;font-size:4.2cqw" data-k="c8p"></div>
+      <img class="phone float rv" style="--d:300" src="assets/hero/ask-b.png" alt="">
+    </section>
+
+    <!-- 9 · bonus: their best paywall line is in their reviews -->
+    <section class="card bg-gold" data-ms="9500" data-light>
+      <svg class="deco" viewBox="-50 -50 100 100" style="width:160cqw;height:160cqw;left:-30cqw;top:56cqw;opacity:.22"><g class="spinme burst" fill="#fff"></g></svg>
+      <div class="lbl rv" style="color:var(--beni2)" data-k="c9l"></div>
+      <div class="h mt1 rv" style="--d:100;font-size:8.8cqw" data-k="c9h"></div>
+      <div class="quote mt3 rv" style="--d:300">「音声だけじゃなくてクイズとかできるしお金払う意味めっちゃある!!」</div>
+      <div class="tr rv" style="--d:330"><small data-k="ours"></small><span data-k="q3"></span></div>
+      <div class="qby rv" style="--d:360" data-k="q3by"></div>
+      <div class="quote mt2 rv" style="--d:420">「英語アプリみたいに広告やライフがないのでやり込める」</div>
+      <div class="tr rv" style="--d:450"><small data-k="ours"></small><span data-k="q4"></span></div>
+      <div class="qby rv" style="--d:480" data-k="q4by"></div>
+      <div class="p mt2 rv" style="--d:540;font-size:4.1cqw;font-weight:600" data-k="c9p"></div>
+      <div class="src auto rv" style="--d:650;opacity:.8" data-k="c9s"></div>
+    </section>
+
+    <!-- 10 · outcome -->
+    <section class="card bg-night" data-ms="8000">
+      <svg class="deco" viewBox="-50 -50 100 100" style="width:160cqw;height:160cqw;left:-30cqw;top:36cqw;opacity:.1"><g class="spinme burst" fill="#F8BC00"></g></svg>
+      <div class="lbl rv" style="color:var(--gold)" data-k="c10l"></div>
+      <div class="h mt1 rv" style="--d:100" data-k="c10h"></div>
+      <div class="giant mt3 pop" style="font-size:19.5cqw;color:var(--gold);--d:250;letter-spacing:-.05em" data-k="r1020"></div>
+      <div class="p rv" style="--d:300;font-weight:800" data-k="trials"></div>
+      <div class="giant mt2 pop" style="font-size:19.5cqw;color:var(--plum);--d:400;letter-spacing:-.05em" data-k="r1015"></div>
+      <div class="p rv" style="--d:450;font-weight:800" data-k="arpuLong"></div>
+      <div class="src auto rv" style="--d:600;opacity:.8" data-k="c10s"></div>
+    </section>
+
+    <!-- 11 · end -->
+    <section class="card bg-beni" data-ms="12000" data-end>
+      <svg class="sprig rv" id="endSprig" style="--d:50" viewBox="0 0 100 14" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <img class="pig pop" style="--d:300" src="assets/crop/pig.jpg" alt="">
+      <div class="lbl mt1 rv" style="color:#FFE38A" data-k="c11l"></div>
+      <div class="h mt1 rv" style="--d:100;font-size:8.8cqw;max-width:64cqw" data-k="c11h"></div>
+      <div class="yoi mt1 rv" style="--d:180">良いお年を。</div>
+      <div class="p mt2 rv" style="--d:250;font-size:4cqw" data-k="c11p"></div>
+      <div class="btns rv" style="--d:400">
+        <a class="btn" href="./?view=proto"><span data-k="b1"></span><span>→</span></a>
+        <a class="btn ghost" href="./"><span data-k="b2"></span><span>→</span></a>
+        <a class="btn ghost" href="https://adapty.io/schedule-demo/" target="_blank" rel="noopener"><span data-k="b3"></span><span>↗</span></a>
+      </div>
+      <button class="replay rv" style="--d:500" id="replay" data-k="replay"></button>
+      <div class="src auto rv" style="--d:600" data-k="c11s"></div>
+    </section>
+    <canvas id="sspark" aria-hidden="true"></canvas>
+  </div>
+  <button class="side next" id="sNext" aria-label="Next card">›</button>
+</div>
+
+<!-- ───────── GIF stage (only with ?gif) ───────── -->
+<div id="gifStage" aria-hidden="true">
+  <div class="gs-glow"></div>
+  <div class="gs-sun"></div>
+  <div class="gs-sea"></div>
+  <div id="gsPetals"></div>
+  <div class="gs-branch" id="gsBranch"></div>
+  <img class="gs-logo" src="assets/brand/logo-white.svg" alt="">
+  <div class="gs-copy">
+    <div class="k" data-k="kick"></div>
+    <h2 data-k="h1"></h2>
+    <p data-k="gifP"></p>
+    <div class="gs-pill" data-k="gifPill"></div>
+  </div>
+  <div class="gs-gw" id="gsGw">
+    <div class="gs-rays"><svg viewBox="-100 -100 200 200" width="420" height="420" id="gsRaysSvg"></svg></div>
+    <div class="gs-card gs-c1"><b data-k="mini1n"></b><span data-k="mini1"></span></div>
+    <div class="gs-card gs-c2"><b data-k="mini2n"></b><span data-k="mini2"></span></div>
+    <div class="gs-card gs-c3"><b data-k="mini3n"></b><span data-k="mini3"></span></div>
+    <div id="gsGiftSlot"></div>
+  </div>
+  <div class="gs-from" data-k="brand"></div>
+</div>
+
+<script>
+(() => {
+const Q = new URLSearchParams(location.search);
+const L = Q.get('lang') === 'ja' ? 'ja' : 'en';
+document.documentElement.lang = L;
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const COLORS = ['#F8BC00','#FFE38A','#C8323A','#FD91D0','#FFF8EA','#00ADA9'];
+const PETALS = ['#FD91D0','#FFC2E2','#FFF8EA','#EF52AD','#FFE38A'];
+
+/* ───── words: English first; Japanese is our own translation (for a native read) ───── */
+const T = {en:{
+  kick:'To booco · from Adapty', brand:'Adapty · Year-end growth audit', skip:'Skip to the audit',
+  h1:'Your 2026, <em>wrapped.</em>',
+  introP:'A year of reviews, your Plus prices and five ideas for 2027 inside. Open the box: it takes a minute.',
+  openBtn:'Open your gift', openSmall:'Tap the box · 11 cards · about a minute',
+  mini1n:'4.5★', mini1:'from 24,782 ratings in Japan', mini2n:'5', mini2:'ideas for 2027', mini3n:'+10–20%', mini3:'trial starts',
+  gifP:'What learners say, what your Plus prices show and five ideas for 2027.', gifPill:'Open your gift →',
+  c1h:'We spent 2026 with your app.', c1t:'Here’s what we learned, and five ideas for 2027.',
+  c1p:'We read a year of reviews, your booco Plus prices and your App Store page, the way a new learner meets them.',
+  c2l:'What learners love', c2p:'<b>24,782 ratings</b> on the Japanese App Store.', ours:'Our translation',
+  q1:'Whatever the name sounds like, there’s nothing to boo about. A wonderful app.', q1by:'April 2026 · ★★★★★',
+  q2:'So groundbreaking, I wish I’d found it sooner.', q2by:'December 2025 · ★★★★★',
+  c2e:'And results: three reviewers this year report one, from two 英検 passes in a row to scores that went up.',
+  c3l:'A year of reviews · 238, all read', c3h:'What the year <em>said.</em>',
+  c3a:'say booco helps them study every day or keep going',
+  c3b:'praise the quizzes and going back over mistakes',
+  c3c:'use it in spare moments: the commute, cooking, five minutes',
+  c3d:'thank you for the free audio of their book',
+  c3w:'<b>What they want more of:</b> picking up where they left off. 11 reviews ask for a bookmark or a resume button.',
+  c3s:'Every written review on the Japanese App Store from 1 December 2025 to 1 December 2026, counted by reading. A review can count in more than one row.',
+  c4l:'Before the first launch',
+  c4h:'goals on your App Store page.',
+  c4p:'A TOEIC® score, an 英検 pass, English for trips: your page speaks to all three. The first launch can ask which one, and open its book.',
+  c4s:'From your Japanese App Store listing. We haven’t walked your live first launch.',
+  c5l:'booco Plus on the App Store', c5m:'¥3,200 a month × 12 = ¥38,400<br>¥23,000 a year', c5h:'less on the year.',
+  c5p:'That’s ¥1,917 a month, and first-timers get 7 days free. Say both on the paywall, and pick the year for them.',
+  i3c:'Idea 03 · +10–15% ARPU',
+  c5s:'¥23,000 a year and ¥3,200 a month: the Japanese App Store In-App Purchases list and booco.jp. 7 free days for first-time members: your description and FAQ.',
+  c6l:'Inside the box', c6h:'Five ideas <em>for 2027.</em>',
+  i1:'A first right answer before any price', i2:'Ask their goal, open its book', i3:'Make the yearly plan the easy pick',
+  i4:'Your stars and what Plus adds, at the price', i5:'A smaller step for people who close',
+  i1r:'+10–20% trials', i2r:'+8–20% trials', i3r:'+10–15% ARPU', i4r:'+10–15% trials', i5r:'+3–6% trials',
+  c6s:'Trials = trial starts per install. ARPU = revenue per paying learner. Ranges are Adapty’s for a change of this size.',
+  c7l:'The biggest gift', c7h:'A first right answer, <em>before any price.</em>', r1020:'+10–20%', r1015:'+10–15%', r820:'+8–20%', trials:'trial starts',
+  c7p:'Three words from the book their goal picked, a right answer in seconds, then booco Plus. The quizzes learners praise get to sell Plus too.',
+  c8l:'One more idea', c8h:'Ask their goal, <em>open its book.</em>',
+  c8p:'One question: a TOEIC® score, an 英検 grade or minutes a week. The answer picks the book, and the paywall says it back: “Aim for 600: 7 days free.”',
+  c9l:'A bonus gift', c9h:'Your best paywall line is <em>in your reviews.</em>',
+  q3:'Not just audio: you get quizzes too. Totally worth paying for!!', q3by:'April 2026 · ★★★★★',
+  q4:'No ads and no lives like other English apps, so I can really dig in.', q4by:'March 2026 · ★★★★★',
+  c9p:'Plus already gives what learners pay for. Put their words next to the price, in their Japanese.',
+  c9s:'Two reviews from the Japanese App Store, quoted as written. No percentage here: a test shows the lift.',
+  c10l:'Run together', c10h:'What 2027 <em>could</em> look like.', arpuLong:'revenue per paying learner',
+  c10s:'The ideas overlap, so they don’t add up. Each change runs as an A/B test against today’s first launch.',
+  c11l:'That’s a wrap', c11h:'Happy holidays and a happy new year, <em style="color:#FFE38A">booco.</em>',
+  c11p:'The full audit is one tap away: three first launches in your design and at your prices, with all five ideas on the screens where they belong.',
+  b1:'Open the prototype', b2:'Read the full audit', b3:'Book a demo', replay:'Replay from the start',
+  c11s:'From Adapty. Sources: booco on the Japanese App Store (4.5 from 24,782 ratings, In-App Purchase prices), booco.jp, and every written review there from 1 Dec 2025 to 1 Dec 2026. Review translations are ours.'
+}, ja:{
+  kick:'booco へ · Adapty より', brand:'Adapty · 年末グロース監査', skip:'監査ページへ',
+  h1:'あなたの2026年を、<em>ラッピング。</em>',
+  introP:'1年分のレビュー、booco Plus の価格、そして2027年への5つのアイデア。箱を開けてください。1分で読めます。',
+  openBtn:'ギフトを開ける', openSmall:'箱をタップ · 11枚 · 約1分',
+  mini1n:'4.5★', mini1:'日本で24,782件の評価', mini2n:'5', mini2:'2027年へのアイデア', mini3n:'+10–20%', mini3:'トライアル開始',
+  gifP:'学習者の声、Plus の価格、そして2027年への5つのアイデア。', gifPill:'ギフトを開ける →',
+  c1h:'2026年、あなたのアプリと過ごしました。', c1t:'わかったこと、そして2027年への5つのアイデア。',
+  c1p:'1年分のレビュー、booco Plus の価格、App Store のページを、新しい学習者と同じ目線で読みました。',
+  c2l:'学習者に愛されているところ', c2p:'日本の App Store で <b>24,782件</b> の評価。', ours:'',
+  q1:'', q1by:'2026年4月 · ★★★★★', q2:'', q2by:'2025年12月 · ★★★★★',
+  c2e:'そして成果も。今年は3人が報告しています。英検に2年続けて合格、点数アップ。',
+  c3l:'1年分のレビュー · 238件をすべて読みました', c3h:'この1年の<em>声。</em>',
+  c3a:'件が「毎日続けられる」「続けやすい」と',
+  c3b:'件がクイズと間違えた問題の復習をほめています',
+  c3c:'件がスキマ時間に。通勤、料理中、5分ずつ',
+  c3d:'件が本の音声が無料なことに感謝',
+  c3w:'<b>もっと欲しいもの：</b>前回の続きから再開。11件がしおりや「続きから」ボタンを求めています。',
+  c3s:'2025年12月1日〜2026年12月1日に日本の App Store に書かれたレビューをすべて読んで数えました。1件が複数の行に入ることがあります。',
+  c4l:'はじめての起動の前に',
+  c4h:'つの目標が、App Store ページに。',
+  c4p:'TOEIC® のスコア、英検の合格、旅行の英語。ページは3人に語りかけています。最初の起動でどれかを聞き、その本を開けます。',
+  c4s:'日本の App Store の掲載情報より。実際の初回起動はまだ確認していません。',
+  c5l:'App Store の booco Plus', c5m:'月額 ¥3,200 × 12 = ¥38,400<br>年額 ¥23,000', c5h:'年額ならおトク。',
+  c5p:'月あたり ¥1,917。初めての方は7日間無料。ペイウォールでその両方を伝え、年額を選んだ状態に。',
+  i3c:'アイデア03 · ARPU +10–15%',
+  c5s:'年額 ¥23,000・月額 ¥3,200：日本の App Store の App内課金一覧と booco.jp。初めての方の7日間無料：説明文と FAQ。',
+  c6l:'箱の中身', c6h:'2027年への<em>5つのアイデア。</em>',
+  i1:'価格の前に、まず1問正解', i2:'目標を聞いて、その本を開く', i3:'年額プランを選びやすく',
+  i4:'評価と Plus の中身を価格のそばに', i5:'閉じた人に、小さな一歩を',
+  i1r:'+10–20% 開始', i2r:'+8–20% 開始', i3r:'ARPU +10–15%', i4r:'+10–15% 開始', i5r:'+3–6% 開始',
+  c6s:'開始 = インストールあたりのトライアル開始。ARPU = 有料学習者1人あたりの収益。幅はこの規模の変更に対する Adapty の目安です。',
+  c7l:'いちばんのギフト', c7h:'価格の前に、<em>まず1問正解。</em>', r1020:'+10–20%', r1015:'+10–15%', r820:'+8–20%', trials:'トライアル開始',
+  c7p:'目標で選んだ本から3語。数秒で正解して、それから booco Plus。学習者がほめるクイズに、Plus の魅力も伝えてもらいます。',
+  c8l:'もうひとつのアイデア', c8h:'目標を聞いて、<em>その本を開く。</em>',
+  c8p:'質問はひとつ。TOEIC® のスコア、英検の級、または1週間の時間。答えで本が決まり、ペイウォールが言い返します。「600点へ。7日間無料。」',
+  c9l:'おまけのギフト', c9h:'最高のペイウォールの言葉は、<em>レビューの中に。</em>',
+  q3:'', q3by:'2026年4月 · ★★★★★', q4:'', q4by:'2026年3月 · ★★★★★',
+  c9p:'Plus はすでに、学習者がお金を払う理由を持っています。その言葉を、価格のそばに。',
+  c9s:'日本の App Store のレビュー2件を原文のまま引用。ここに数字はありません。効果はテストで確かめます。',
+  c10l:'すべて合わせると', c10h:'2027年は<em>こうなるかも。</em>', arpuLong:'有料学習者1人あたりの収益',
+  c10s:'アイデアは重なるので、単純には足し算できません。どの変更も、今の初回起動との A/B テストで確かめます。',
+  c11l:'おしまい', c11h:'Happy holidays、そして良い新年を、<em style="color:#FFE38A">booco。</em>',
+  c11p:'監査の全体はワンタップ先に。あなたのデザインと価格で作った3つの初回起動に、5つのアイデアがそれぞれの画面に入っています。',
+  b1:'プロトタイプを開く', b2:'監査ページを読む', b3:'デモを予約', replay:'最初から見る',
+  c11s:'Adapty より。出典：日本の App Store の booco（評価4.5・24,782件、App内課金の価格）、booco.jp、2025年12月1日〜2026年12月1日に日本の App Store に書かれたすべてのレビュー。この日本語は Adapty による翻訳です。'
+}}[L];
+function applyText(){
+  $$('[data-k]').forEach(el => { const v = T[el.dataset.k]; if (v != null) el.innerHTML = v; });
+  $$('[data-count]').forEach(el => el.textContent = fmt(+el.dataset.count, +(el.dataset.dec||0)));
+  $$('.lang a').forEach(a => a.classList.toggle('on', a.dataset.l === L));
+}
+const fmt = (v, dec) => dec ? v.toFixed(dec) : Math.round(v).toLocaleString('en-US');
+
+/* ───── patterns: plum blossoms and seigaiha waves ───── */
+const uri = s => `url("data:image/svg+xml,${encodeURIComponent(s)}")`;
+const blossom = (x, y, r, fill, mid='#F8BC00') => { let s = '';
+  for (let k = 0; k < 5; k++) { const a = (k*72 - 90)*Math.PI/180; s += `<circle cx='${(x + Math.cos(a)*r*.5).toFixed(2)}' cy='${(y + Math.sin(a)*r*.5).toFixed(2)}' r='${(r*.5).toFixed(2)}' fill='${fill}'/>`; }
+  return s + `<circle cx='${x}' cy='${y}' r='${(r*.24).toFixed(2)}' fill='${mid}'/>`; };
+const blosImg = (fill, mid) => uri(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='-10 -10 20 20'>${blossom(0,0,9.2,fill,mid)}</svg>`);
+const seigaiha = (base, line, W, H) => { const r = W/2, rings = c => `<circle cx='${c[0]}' cy='${c[1]}' r='${r-.5}' fill='${base}' stroke='${line}' stroke-width='1.1'/>` +
+    [.74,.5,.28].map(f => `<circle cx='${c[0]}' cy='${c[1]}' r='${(r*f).toFixed(1)}' fill='none' stroke='${line}' stroke-width='1.1'/>`).join('');
+  return `<svg xmlns='http://www.w3.org/2000/svg' width='${W}' height='${H}'>` + [[0,H/2],[W,H/2],[-W/2,H],[W/2,H],[W*1.5,H]].map(rings).join('') + `</svg>`; };
+const R = document.documentElement.style;
+R.setProperty('--pat-paper', uri(seigaiha('#009893', '#3FC7C2', 40, 20)));
+R.setProperty('--pat-sea', uri(seigaiha('#0A4544', '#1E6B69', 40, 20)));
+R.setProperty('--pat-sea2', uri(seigaiha('none', '#FFF8EA', 40, 20)));
+R.setProperty('--pat-blos', uri(`<svg xmlns='http://www.w3.org/2000/svg' width='80' height='80'>${blossom(20,20,9,'#fff','#fff')}${blossom(60,58,5,'#fff','#fff')}<circle cx='62' cy='17' r='2' fill='#fff'/><circle cx='18' cy='62' r='1.5' fill='#fff'/></svg>`));
+R.setProperty('--pat-gold', uri(`<svg xmlns='http://www.w3.org/2000/svg' width='80' height='80'>${blossom(20,22,9,'#F8BC00','#FFE38A')}${blossom(60,60,5,'#F8BC00','#FFE38A')}<circle cx='66' cy='14' r='2' fill='#F8BC00'/><circle cx='14' cy='64' r='2.4' fill='#F8BC00'/></svg>`));
+R.setProperty('--pat-paperc', uri(`<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><g opacity='.3'>${blossom(28,30,10,'#FD91D0','#F8BC00')}</g><g opacity='.22'>${blossom(92,96,6,'#00ADA9','#F8BC00')}</g><circle cx='88' cy='30' r='3' fill='#C8323A' opacity='.14'/><circle cx='30' cy='92' r='2.4' fill='#C8323A' opacity='.14'/></svg>`));
+const BLOS = [blosImg('#FD91D0','#F8BC00'), blosImg('#FFF3F8','#F8BC00'), blosImg('#C8323A','#FFE38A'), blosImg('#FFC2E2','#F8BC00')];
+R.setProperty('--img-blos-w', BLOS[1]);
+
+/* ───── rays (the sunrise), bursts ───── */
+function rays(svg, n){
+  let s=''; for(let i=0;i<n;i++){ const a=i*2*Math.PI/n, w=Math.PI/n*.55;
+    s+=`<path d="M0 0 L${100*Math.cos(a-w)} ${100*Math.sin(a-w)} L${100*Math.cos(a+w)} ${100*Math.sin(a+w)} Z" fill="#F8BC00" opacity=".3"/>`; }
+  svg.innerHTML = `<defs><radialGradient id="rg${svg.id}"><stop offset="0" stop-color="#fff6d6" stop-opacity=".95"/><stop offset=".35" stop-color="#FFE38A" stop-opacity=".35"/><stop offset="1" stop-color="#F8BC00" stop-opacity="0"/></radialGradient></defs>`+s+`<circle r="60" fill="url(#rg${svg.id})"/>`;
+}
+rays($('#raysSvg'), 16); rays($('#gsRaysSvg'), 16);
+$$('.burst').forEach(g => { let p=''; const n=22; for(let i=0;i<n*2;i++){ const r=i%2?30:50, a=i*Math.PI/n; p+=`${(r*Math.cos(a)).toFixed(1)},${(r*Math.sin(a)).toFixed(1)} `; } g.innerHTML=`<polygon points="${p}"/>`; });
+
+/* ───── plum branches from the two top corners, blossoms along them; the middle stays clear for the text ───── */
+function branches(el, W, opt){
+  const reach = Math.min(W*opt.frac, opt.max), H = opt.h; let html = '', k = 0;
+  [0, 1].forEach(side => {
+    const mx = x => side ? W - x : x;
+    const p0 = [mx(-10), opt.y0], c1 = [mx(reach*.35), opt.y0 + opt.sag*1.1], p1 = [mx(reach), opt.y0 + opt.sag*.55];
+    const tw = [[.45, mx(reach*.5), opt.y0 - 6], [.7, mx(reach*.78), opt.y0 + opt.sag*1.25]];
+    let d = `M${p0[0]} ${p0[1]} Q${c1[0]} ${c1[1]} ${p1[0]} ${p1[1]}`;
+    const at = t => [(1-t)*(1-t)*p0[0] + 2*(1-t)*t*c1[0] + t*t*p1[0], (1-t)*(1-t)*p0[1] + 2*(1-t)*t*c1[1] + t*t*p1[1]];
+    tw.forEach(([t, x, y]) => { const [bx, by] = at(t); d += ` M${bx.toFixed(1)} ${by.toFixed(1)} L${x.toFixed(1)} ${y.toFixed(1)}`; });
+    html += `<path d="${d}" stroke="#3B2418" stroke-width="${opt.sw}" stroke-linecap="round" fill="none"/>`;
+    const spots = [];
+    for (let j = 0; j < opt.per; j++) spots.push(at(.12 + j*(.86/(opt.per-1))));
+    tw.forEach(([t, x, y]) => spots.push([x, y]));
+    spots.forEach(([x, y], j) => {
+      const s = opt.s[(j + side) % opt.s.length], off = (j % 2 ? 1 : -1) * s*.35;
+      const b = document.createElement('i'); b.className = opt.cls;
+      b.style.cssText = `left:${x.toFixed(1)}px;top:${(y + off).toFixed(1)}px;--s:${s}px;--r:${(j*47)%72}deg;--on:${(.3 + k*.06).toFixed(2)}s;--t:${(2.6 + (k%3)*.5).toFixed(1)}s;--dl:${(-(k*.37)%3.2).toFixed(2)}s`;
+      b.style.setProperty('--img', BLOS[(j + side*2) % 4]); el.appendChild(b); k++; });
+  });
+  el.insertAdjacentHTML('afterbegin', `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${html}</svg>`);
+}
+
+/* ───── GIF mode ───── */
+if (Q.has('gif')) {
+  document.body.classList.add('gifmode'); const SQ = Q.has('sq'); if (SQ) document.body.classList.add('sq');
+  applyText();
+  $('#gsGiftSlot').appendChild($('#gift').cloneNode(true));
+  const g = $('#gsGiftSlot .gift'); ['id','tabindex','role'].forEach(a => g.removeAttribute(a));
+  g.querySelector('#bg1').id = 'bg2'; g.querySelectorAll('[fill="url(#bg1)"]').forEach(p => p.setAttribute('fill', 'url(#bg2)'));
+  branches($('#gsBranch'), 600, {frac:.3, max:SQ ? 190 : 170, y0:6, sag:22, sw:3, h:80, per:5, s:[14,11,16,12], cls:'gs-blos'});
+  let seed = 41; const rnd = () => { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; };
+  const H = SQ ? 600 : 400; let s = '';
+  for (let i = 0; i < (SQ ? 22 : 18); i++) { const du = [3.2, 6.4, 6.4][i % 3];
+    const px = SQ ? (i % 2 ? 450 + rnd()*150 : rnd()*140) : 372 + rnd()*228;
+    s += `<i class="gs-petal" style="left:${px.toFixed(0)}px;--s:${(5+rnd()*4).toFixed(1)}px;--c:${PETALS[i%5]};--o:${(.55+rnd()*.4).toFixed(2)};--du:${du}s;--dx:${(rnd()*60-30).toFixed(0)}px;--fall:${(H*(.7+rnd()*.4)).toFixed(0)}px;--rot:${(rnd()*540-270).toFixed(0)}deg;animation-delay:${(-rnd()*du).toFixed(2)}s"></i>`; }
+  $('#gsPetals').innerHTML = s;
+  let c = ''; for (let i = 0; i < 36; i++) { const a = -Math.PI*(.12+rnd()*.76), v = 90+rnd()*120;
+    c += `<i class="gs-conf" style="--x:${(Math.cos(a)*v).toFixed(0)}px;--y:${(Math.sin(a)*v).toFixed(0)}px;--r:${(rnd()*900-450).toFixed(0)}deg;--w:${(4+rnd()*4).toFixed(1)}px;--h:${(6+rnd()*6).toFixed(1)}px;--c:${COLORS[i%COLORS.length]}"></i>`; }
+  $('#gsGw').insertAdjacentHTML('beforeend', c);
+  window.GIF_MS = 6400; window.GIF_H = H;
+  window.gifAt = ms => document.getAnimations().forEach(a => { a.pause(); a.currentTime = ms; });
+  if (Q.has('t')) requestAnimationFrame(() => gifAt(+Q.get('t')));
+  return;
+}
+
+applyText();
+$('#story').setAttribute('aria-label', 'booco Wrapped 2026');
+
+/* end-card sprig: one plum twig with blossoms sitting on it */
+(() => { const sv = $('#endSprig'); let h = '<path d="M-2 3 Q30 13 62 6 T102 4" stroke="#3B2418" stroke-width="1.8" fill="none" vector-effect="non-scaling-stroke"/>';
+  const cols = ['#FD91D0','#FFF3F8','#FFC2E2','#FFE38A'];
+  [[8,6.6],[19,9],[31,10.2],[44,9],[57,7],[70,5.6],[83,4.4],[94,4.2]].forEach(([x, y], k) => {
+    let pet = ''; for (let q = 0; q < 5; q++) { const an = (q*72 - 90 + k*20)*Math.PI/180; pet += `<circle cx="${(Math.cos(an)*1.25).toFixed(2)}" cy="${(Math.sin(an)*1.25).toFixed(2)}" r="1.25" fill="${cols[k%4]}"/>`; }
+    h += `<g transform="translate(${x} ${y}) scale(.87 1)"><g>${pet}<circle r=".6" fill="#F8BC00"/><animateTransform attributeName="transform" type="scale" values="1;1.15;1" dur="${(2.4+(k%3)*.5).toFixed(1)}s" repeatCount="indefinite"/></g></g>`; });
+  sv.innerHTML = h; })();
+
+/* ───── background: falling plum petals ───── */
+function petalField(canvas, count, opts = {}){
+  const x = canvas.getContext('2d'); let W, H, F = [];
+  function size(){ const d = devicePixelRatio || 1, r = canvas.getBoundingClientRect(); W = canvas.width = Math.max(1, r.width*d); H = canvas.height = Math.max(1, r.height*d);
+    const n = RM ? Math.round(count()/4) : count();
+    F = Array.from({length:n}, () => { const z = Math.random(); return {x:Math.random()*W, y:Math.random()*H, r:(2.4 + z*3.6)*d*(opts.scale||1), v:(.25 + z*.7)*d, p:Math.random()*6.28, sp:.01+Math.random()*.02, rot:Math.random()*6.28, vr:(Math.random()-.5)*.04, o:(.45 + z*.5)*(opts.alpha||1), c:PETALS[Math.floor(Math.random()*5)]}; }); }
+  size(); addEventListener('resize', size);
+  return { size, tick(){ x.clearRect(0,0,W,H);
+    for (const f of F) { if (!RM) { f.y += f.v; f.p += f.sp; f.x += Math.sin(f.p)*.6; f.rot += f.vr; if (f.y > H + 10) { f.y = -10; f.x = Math.random()*W; } }
+      x.globalAlpha = f.o; x.fillStyle = f.c; x.save(); x.translate(f.x, f.y); x.rotate(f.rot); x.scale(1, .55 + .45*Math.abs(Math.sin(f.p*2)));
+      x.beginPath(); x.ellipse(0, 0, f.r, f.r*.66, 0, 0, 6.283); x.fill(); x.restore(); } } };
+}
+const S1 = petalField($('#spark'), () => Math.round(Math.min(70, innerWidth/18)));
+const S2 = petalField($('#sspark'), () => 18, {alpha:.5, scale:.8});
+let storyOpen = false;
+(function frame(){ if (!storyOpen) S1.tick(); else S2.tick(); requestAnimationFrame(frame); })();
+const BO = () => ({frac: innerWidth < 700 ? .3 : .26, max: 380, y0: 8, sag: innerWidth < 700 ? 28 : 40, sw: innerWidth < 700 ? 3 : 4, h:150, per: innerWidth < 700 ? 5 : 7, s: innerWidth < 700 ? [16,12,18,13] : [20,15,24,16], cls:'blos'});
+const drawBranch = () => { const el = $('#branch'); el.innerHTML = ''; branches(el, innerWidth, BO()); };
+drawBranch();
+let gw = innerWidth; addEventListener('resize', () => { if (Math.abs(innerWidth - gw) > 40) { gw = innerWidth; drawBranch(); } });
+
+/* ───── confetti ───── */
+const cc = $('#confetti'), cx = cc.getContext('2d'); let bits = [], cRun = false;
+function burst(){
+  if (RM) return; const d = devicePixelRatio || 1; cc.width = innerWidth*d; cc.height = innerHeight*d;
+  const r = $('#gift').getBoundingClientRect(), ox = (r.left + r.width/2)*d, oy = (r.top + r.height*.3)*d;
+  for (let i = 0; i < 200; i++) { const a = -Math.PI*(.1+Math.random()*.8), v = (6+Math.random()*13)*d;
+    bits.push({x:ox, y:oy, vx:Math.cos(a)*v, vy:Math.sin(a)*v, w:(5+Math.random()*6)*d, h:(8+Math.random()*8)*d, r:Math.random()*6, vr:(Math.random()-.5)*.4, c:COLORS[i%COLORS.length], l:1, flower: i%6===0}); }
+  if (!cRun) { cRun = true; requestAnimationFrame(cTick); }
+}
+function cTick(){ cx.clearRect(0,0,cc.width,cc.height); const d = devicePixelRatio || 1;
+  bits = bits.filter(b => b.l > 0 && b.y < cc.height+40);
+  for (const b of bits) { b.vy += .32*d; b.vx *= .985; b.vy *= .985; b.x += b.vx; b.y += b.vy; b.r += b.vr; b.l -= .0055;
+    cx.save(); cx.globalAlpha = Math.max(0, Math.min(1, b.l*2)); cx.translate(b.x, b.y); cx.rotate(b.r); cx.fillStyle = b.flower ? '#FD91D0' : b.c;
+    if (b.flower) { const s = b.w*.55; for (let k=0;k<5;k++){ const a = k*1.2566; cx.beginPath(); cx.arc(Math.cos(a)*s, Math.sin(a)*s, s, 0, 6.283); cx.fill(); } cx.fillStyle = '#F8BC00'; cx.beginPath(); cx.arc(0,0,s*.5,0,6.283); cx.fill(); }
+    else { cx.scale(1, Math.cos(b.r*2)); cx.fillRect(-b.w/2, -b.h/2, b.w, b.h); }
+    cx.restore(); }
+  if (bits.length) requestAnimationFrame(cTick); else { cRun = false; cx.clearRect(0,0,cc.width,cc.height); } }
+
+/* ───── story ───── */
+const cards = $$('.card'), story = $('#story'), wrap = $('#wrap');
+$('#bars').innerHTML = cards.map(() => '<div class="pb"><i></i></div>').join('');
+const fills = $$('#bars i');
+let cur = -1, t0 = 0, elapsed = 0, paused = false, raf = 0;
+const LQ = L === 'ja' ? 'lang=ja' : '';
+function setSW(){ document.documentElement.style.setProperty('--sw', story.offsetWidth + 'px'); }
+function countUp(card){
+  card.querySelectorAll('[data-count]').forEach(el => {
+    const to = +el.dataset.count, from = +(el.dataset.from||0), dec = +(el.dataset.dec||0), t1 = performance.now(), D = RM ? 0 : 1100;
+    const step = now => { const k = D ? Math.min(1, (now-t1)/D) : 1, e = 1 - Math.pow(1-k, 3);
+      el.textContent = fmt(from + (to-from)*e, dec); if (k < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step); });
+}
+function show(i){
+  i = Math.max(0, Math.min(cards.length-1, i));
+  cards.forEach((c, k) => c.classList.toggle('on', k === i));
+  story.classList.toggle('light', cards[i].hasAttribute('data-light'));
+  fills.forEach((f, k) => f.style.width = k < i ? '100%' : '0%');
+  cur = i; elapsed = 0; t0 = performance.now(); countUp(cards[i]);
+  history.replaceState(null, '', location.pathname + '?card=' + (i+1) + (LQ ? '&' + LQ : ''));
+}
+function loop(now){
+  if (!storyOpen) return;
+  if (!paused) { const ms = +cards[cur].dataset.ms, e = elapsed + (now - t0);
+    fills[cur].style.width = Math.min(100, e/ms*100) + '%';
+    if (e >= ms) { if (cur < cards.length-1) show(cur+1); else { fills[cur].style.width = '100%'; paused = true; setPauseIcon(); } } }
+  raf = requestAnimationFrame(loop);
+}
+function setPause(p){ if (p === paused) return; if (p) elapsed += performance.now() - t0; else t0 = performance.now(); paused = p; setPauseIcon(); }
+function setPauseIcon(){ const b = $('#pauseBtn'); b.textContent = paused ? '▶' : '❚❚'; b.setAttribute('aria-label', paused ? 'Play' : 'Pause'); }
+function openStory(i = 0){
+  storyOpen = true; wrap.classList.add('on'); wrap.setAttribute('aria-hidden', 'false'); paused = false; setPauseIcon(); setSW(); S2.size();
+  show(i); cancelAnimationFrame(raf); raf = requestAnimationFrame(loop);
+}
+function closeStory(){
+  storyOpen = false; wrap.classList.remove('on'); wrap.setAttribute('aria-hidden', 'true');
+  cards.forEach(c => c.classList.remove('on'));
+  $('#scene').classList.remove('opened'); history.replaceState(null, '', location.pathname + (LQ ? '?' + LQ : ''));
+}
+let opening = false;
+function openGift(){
+  if (opening) return; opening = true;
+  $('#scene').classList.add('opened'); setTimeout(burst, 180);
+  setTimeout(() => { openStory(0); opening = false; }, RM ? 200 : 1800);
+}
+$('#gift').addEventListener('click', openGift);
+$('#gift').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openGift(); } });
+$('#openBtn').addEventListener('click', openGift);
+$('#closeBtn').addEventListener('click', e => { e.stopPropagation(); closeStory(); });
+$('#pauseBtn').addEventListener('click', e => { e.stopPropagation(); setPause(!paused); });
+$('#replay').addEventListener('click', e => { e.stopPropagation(); paused = false; setPauseIcon(); show(0); });
+$('#sPrev').addEventListener('click', () => show(cur-1));
+$('#sNext').addEventListener('click', () => { if (cur < cards.length-1) show(cur+1); });
+wrap.addEventListener('click', e => { if (e.target === wrap) closeStory(); });
+
+let holdT = 0, held = false, downX = 0;
+const taps = $('#taps');
+taps.addEventListener('pointerdown', e => { downX = e.clientX; held = false; holdT = setTimeout(() => { held = true; setPause(true); }, 240); });
+taps.addEventListener('pointerup', () => { clearTimeout(holdT);
+  if (held) { setPause(false); return; }
+  const r = story.getBoundingClientRect();
+  if (downX - r.left < r.width*.3) show(cur-1); else if (cur < cards.length-1) show(cur+1); });
+taps.addEventListener('pointerleave', () => { clearTimeout(holdT); if (held) { held = false; setPause(false); } });
+addEventListener('keydown', e => { if (!storyOpen) return;
+  if (e.key === 'ArrowRight') { if (cur < cards.length-1) show(cur+1); } else if (e.key === 'ArrowLeft') show(cur-1);
+  else if (e.key === ' ') { e.preventDefault(); setPause(!paused); } else if (e.key === 'Escape') closeStory(); });
+addEventListener('resize', () => { if (storyOpen) { setSW(); S2.size(); } });
+document.addEventListener('visibilitychange', () => { if (storyOpen && document.hidden) setPause(true); });
+
+/* deep links: ?card=n opens on that card, ?open skips the box */
+if (Q.has('card')) { $('#scene').classList.add('opened'); openStory((+Q.get('card')||1) - 1); }
+else if (Q.has('open')) openGift();
+})();
+</script>
+</body>
+</html>
